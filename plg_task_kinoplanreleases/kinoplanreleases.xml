@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" group="task" method="upgrade">
+	<name>plg_task_kinoplanreleases</name>
+	<author>mediafoks</author>
+	<creationDate>2026-05</creationDate>
+	<copyright>(C) 2023 Open Source Matters, Inc.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>mediafoks@gmail.com</authorEmail>
+	<version>1.0.0</version>
+	<description>PLG_TASK_KINOPLANRELEASES_XML_DESCRIPTION</description>
+	<namespace path="src">Joomla\Plugin\Task\KinoplanReleases</namespace>
+	<files>
+		<folder>forms</folder>
+		<folder plugin="kinoplanreleases">services</folder>
+		<folder>src</folder>
+	</files>
+	<languages>
+		<language tag="en-GB">language/en-GB/plg_task_kinoplanreleases.ini</language>
+		<language tag="en-GB">language/en-GB/plg_task_kinoplanreleases.sys.ini</language>
+		<language tag="ru-RU">language/ru-RU/plg_task_kinoplanreleases.ini</language>
+		<language tag="ru-RU">language/ru-RU/plg_task_kinoplanreleases.sys.ini</language>
+	</languages>
+
+	<updateservers>
+		<server type="extension" priority="1" name="Yandex Turbo">https://raw.githubusercontent.com/mediafoks/pkg_kinoplanreleases/plg_task_kinoplanreleases/main/update.xml</server>
+	</updateservers>
+</extension>
